@@ -2134,7 +2134,18 @@
       "time": "5:45pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-280945",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-16:0047-280946": {
+      "key": "2026-12-16:0047-280946",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-16",
+      "day": "Wed 16 Dec",
+      "time": "9:30pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-280946",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
     }
   },
-  "updated_at": "2026-12-08T22:56:36.403426+02:00"
+  "updated_at": "2026-12-09T07:32:00.294305+02:00"
 }
