@@ -3696,7 +3696,18 @@
       "time": "11:00pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-276922",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-19:0047-276920": {
+      "key": "2026-12-19:0047-276920",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "MAX",
+      "date": "2026-12-19",
+      "day": "Sat 19 Dec",
+      "time": "10:00pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-276920",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
     }
   },
-  "updated_at": "2026-12-17T08:43:32.709112+02:00"
+  "updated_at": "2026-12-17T15:50:57.465964+02:00"
 }
