@@ -2405,7 +2405,7 @@
       "listed_title": "Dune: Part Three",
       "hall": "GOLD",
       "date": "2026-12-18",
-      "day": "Tomorrow",
+      "day": "Today",
       "time": "6:15pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-281441",
       "movie_info": "https://egy.voxcinemas.com/movies/dune-part-three"
@@ -2482,7 +2482,7 @@
       "listed_title": "Avengers: Doomsday",
       "hall": "Standard",
       "date": "2026-12-18",
-      "day": "Tomorrow",
+      "day": "Today",
       "time": "2:45pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-281335",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
@@ -3709,5 +3709,5 @@
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
     }
   },
-  "updated_at": "2026-12-18T03:47:54.199004+02:00"
+  "updated_at": "2026-12-18T09:24:07.232897+02:00"
 }
