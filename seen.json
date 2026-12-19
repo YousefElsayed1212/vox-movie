@@ -315,7 +315,7 @@
       "listed_title": "Avengers: Doomsday (Infinity Vision)",
       "hall": "MAX",
       "date": "2026-12-20",
-      "day": "Sun 20 Dec",
+      "day": "Tomorrow",
       "time": "10:45am",
       "booking": "https://egy.voxcinemas.com/booking/0047-276943",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
@@ -359,7 +359,7 @@
       "listed_title": "Avengers: Doomsday (Infinity Vision)",
       "hall": "Standard",
       "date": "2026-12-20",
-      "day": "Sun 20 Dec",
+      "day": "Tomorrow",
       "time": "3:00pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-276783",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
@@ -1712,7 +1712,7 @@
       "listed_title": "Avengers: Doomsday (Infinity Vision)",
       "hall": "MAX",
       "date": "2026-12-20",
-      "day": "Sun 20 Dec",
+      "day": "Tomorrow",
       "time": "6:15pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-276941",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
@@ -2768,7 +2768,7 @@
       "listed_title": "Avengers: Doomsday",
       "hall": "Standard",
       "date": "2026-12-19",
-      "day": "Tomorrow",
+      "day": "Today",
       "time": "11:15pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-281490",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
@@ -3709,5 +3709,5 @@
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
     }
   },
-  "updated_at": "2026-12-19T15:12:39.017333+02:00"
+  "updated_at": "2026-12-19T19:42:18.726404+02:00"
 }
