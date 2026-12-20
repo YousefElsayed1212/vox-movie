@@ -568,7 +568,7 @@
       "listed_title": "Avengers: Doomsday",
       "hall": "GOLD",
       "date": "2026-12-21",
-      "day": "Mon 21 Dec",
+      "day": "Tomorrow",
       "time": "3:00pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-276947",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
@@ -1745,7 +1745,7 @@
       "listed_title": "Avengers: Doomsday",
       "hall": "GOLD",
       "date": "2026-12-20",
-      "day": "Tomorrow",
+      "day": "Today",
       "time": "11:45am",
       "booking": "https://egy.voxcinemas.com/booking/0047-276934",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
@@ -3709,5 +3709,5 @@
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
     }
   },
-  "updated_at": "2026-12-20T01:31:37.538821+02:00"
+  "updated_at": "2026-12-20T04:20:42.929546+02:00"
 }
