@@ -953,7 +953,7 @@
       "listed_title": "Avengers: Doomsday (Infinity Vision)",
       "hall": "Standard",
       "date": "2026-12-23",
-      "day": "Wed 23 Dec",
+      "day": "Tomorrow",
       "time": "3:00pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-276795",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
@@ -997,7 +997,7 @@
       "listed_title": "Avengers: Doomsday",
       "hall": "GOLD",
       "date": "2026-12-23",
-      "day": "Wed 23 Dec",
+      "day": "Tomorrow",
       "time": "11:45am",
       "booking": "https://egy.voxcinemas.com/booking/0047-276979",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
@@ -3707,7 +3707,304 @@
       "time": "10:00pm",
       "booking": "https://egy.voxcinemas.com/booking/0047-276920",
       "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281735": {
+      "key": "2026-12-24:0047-281735",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "MAX",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "11:15am",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281735",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281736": {
+      "key": "2026-12-24:0047-281736",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "MAX",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "3:00pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281736",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281818": {
+      "key": "2026-12-24:0047-281818",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "4DX",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "11:30am",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281818",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281820": {
+      "key": "2026-12-24:0047-281820",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "4DX",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "10:15pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281820",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281708": {
+      "key": "2026-12-24:0047-281708",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "10:45am",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281708",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281709": {
+      "key": "2026-12-24:0047-281709",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "2:30pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281709",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281710": {
+      "key": "2026-12-24:0047-281710",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "6:15pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281710",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281711": {
+      "key": "2026-12-24:0047-281711",
+      "movie": "Avengers: Doomsday (Infinity Vision)",
+      "listed_title": "Avengers: Doomsday (Infinity Vision)",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "10:00pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281711",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday-infinity-vision"
+    },
+    "2026-12-24:0047-281680": {
+      "key": "2026-12-24:0047-281680",
+      "movie": "Dune: Part Three",
+      "listed_title": "Dune: Part Three",
+      "hall": "IMAX",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "12:30pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281680",
+      "movie_info": "https://egy.voxcinemas.com/movies/dune-part-three"
+    },
+    "2026-12-24:0047-281681": {
+      "key": "2026-12-24:0047-281681",
+      "movie": "Dune: Part Three",
+      "listed_title": "Dune: Part Three",
+      "hall": "IMAX",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "4:00pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281681",
+      "movie_info": "https://egy.voxcinemas.com/movies/dune-part-three"
+    },
+    "2026-12-24:0047-281682": {
+      "key": "2026-12-24:0047-281682",
+      "movie": "Dune: Part Three",
+      "listed_title": "Dune: Part Three",
+      "hall": "IMAX",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "7:30pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281682",
+      "movie_info": "https://egy.voxcinemas.com/movies/dune-part-three"
+    },
+    "2026-12-24:0047-282084": {
+      "key": "2026-12-24:0047-282084",
+      "movie": "Dune: Part Three",
+      "listed_title": "Dune: Part Three",
+      "hall": "GOLD",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "10:45am",
+      "booking": "https://egy.voxcinemas.com/booking/0047-282084",
+      "movie_info": "https://egy.voxcinemas.com/movies/dune-part-three"
+    },
+    "2026-12-24:0047-282086": {
+      "key": "2026-12-24:0047-282086",
+      "movie": "Dune: Part Three",
+      "listed_title": "Dune: Part Three",
+      "hall": "GOLD",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "6:00pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-282086",
+      "movie_info": "https://egy.voxcinemas.com/movies/dune-part-three"
+    },
+    "2026-12-24:0047-282112": {
+      "key": "2026-12-24:0047-282112",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "GOLD",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "11:15am",
+      "booking": "https://egy.voxcinemas.com/booking/0047-282112",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-282140": {
+      "key": "2026-12-24:0047-282140",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "GOLD",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "11:45am",
+      "booking": "https://egy.voxcinemas.com/booking/0047-282140",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-282113": {
+      "key": "2026-12-24:0047-282113",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "GOLD",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "3:00pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-282113",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-282141": {
+      "key": "2026-12-24:0047-282141",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "GOLD",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "3:30pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-282141",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-282114": {
+      "key": "2026-12-24:0047-282114",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "GOLD",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "6:45pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-282114",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-282177": {
+      "key": "2026-12-24:0047-282177",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "11:00am",
+      "booking": "https://egy.voxcinemas.com/booking/0047-282177",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-281790": {
+      "key": "2026-12-24:0047-281790",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "11:45am",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281790",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-281762": {
+      "key": "2026-12-24:0047-281762",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "12:00pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281762",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-281791": {
+      "key": "2026-12-24:0047-281791",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "3:30pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281791",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-281763": {
+      "key": "2026-12-24:0047-281763",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "3:45pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281763",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-281792": {
+      "key": "2026-12-24:0047-281792",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "7:15pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281792",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-281764": {
+      "key": "2026-12-24:0047-281764",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "7:30pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281764",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-281793": {
+      "key": "2026-12-24:0047-281793",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "11:00pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281793",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
+    },
+    "2026-12-24:0047-281765": {
+      "key": "2026-12-24:0047-281765",
+      "movie": "Avengers: Doomsday",
+      "listed_title": "Avengers: Doomsday",
+      "hall": "Standard",
+      "date": "2026-12-24",
+      "day": "Thu 24 Dec",
+      "time": "11:15pm",
+      "booking": "https://egy.voxcinemas.com/booking/0047-281765",
+      "movie_info": "https://egy.voxcinemas.com/movies/avengers-doomsday"
     }
   },
-  "updated_at": "2026-12-22T13:55:24.681623+02:00"
+  "updated_at": "2026-12-22T21:02:05.203447+02:00"
 }
